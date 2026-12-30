@@ -1,9 +1,3 @@
 User-agent: *
 Allow: /
-
-# Internal authoring tools — not for public indexing
-Disallow: /blog-author.html
-Disallow: /_course-template.html
-Disallow: /course-detail.html
-
 Sitemap: https://stratifyinsights.co.uk/sitemap.xml
