@@ -650,3 +650,11 @@ body{margin:0}[hidden]{display:none!important}
 h2[id]{scroll-margin-top:90px}
 .legalp{max-width:760px;padding:56px 24px 72px;display:grid;gap:16px}.legalp h2{margin-top:24px}.legalp ul{margin:0;padding-inline-start:20px;display:grid;gap:8px;list-style:disc}
 @media(max-width:768px){.legalp{padding:40px 16px 56px}}
+
+/*menu: two product cells, and a phone menu that opens out and scrolls*/
+.drop .cols.nbm{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.drop .phone details{border-bottom:1px solid var(--line)}.drop .phone summary{display:flex;min-height:48px;align-items:center;justify-content:space-between;color:var(--ink);cursor:pointer;list-style:none}.drop .phone summary::-webkit-details-marker{display:none}
+.drop .phone summary::after{content:"";width:8px;height:8px;margin-inline-end:18px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg);transition:transform .2s}.drop .phone [open]>summary::after{transform:translateY(2px) rotate(225deg)}
+.drop .phone details>div{padding:0 0 8px 16px}.drop .phone details a{border:0;min-height:44px}
+@media(max-width:1024px){.site-header>.drop:has(.phone){max-height:calc(100vh - 67px);max-height:calc(100dvh - 67px);overflow-y:auto;overscroll-behavior:contain}}
+.menu[aria-expanded=true]::before{height:18px;background:linear-gradient(45deg,transparent 47%,var(--on-action) 47% 53%,transparent 53%),linear-gradient(-45deg,transparent 47%,var(--on-action) 47% 53%,transparent 53%)}

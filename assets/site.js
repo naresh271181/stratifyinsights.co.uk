@@ -130,7 +130,8 @@ const Demo = class extends Part {
   }
 };
 
-if (location.hash === '#neuli' && document.getElementById('role')) document.getElementById('role').value = 'Neuli for accounting firms';
+const pickNeuli = () => { const r = document.getElementById('role'); if (location.hash === '#neuli' && r) r.value = 'Neuli Advisory'; };
+pickNeuli(); addEventListener('hashchange', pickNeuli);
 const PARTS = { Header, Main, Academy, Demo };
 document.querySelectorAll('[data-part]').forEach((r) => {
   const C = PARTS[r.dataset.part];
