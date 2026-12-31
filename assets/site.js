@@ -130,7 +130,7 @@ const Demo = class extends Part {
   }
 };
 
-const pickNeuli = () => { const r = document.getElementById('role'); if (location.hash === '#neuli' && r) r.value = 'Neuli Advisory'; };
+const pickNeuli = () => { const r = document.getElementById('role'); if (location.hash === '#neuli' && r) r.value = 'Neuli'; };
 pickNeuli(); addEventListener('hashchange', pickNeuli);
 const PARTS = { Header, Main, Academy, Demo };
 document.querySelectorAll('[data-part]').forEach((r) => {
