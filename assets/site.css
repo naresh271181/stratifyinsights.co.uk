@@ -665,3 +665,4 @@ h2[id]{scroll-margin-top:90px}
 .npd .ticks{--mark:#5f646d}
 @media(prefers-reduced-motion:reduce){.ng .ng-m{transition:none}}
 .nsi .caption{color:#5b6272}
+.ptag{margin:0 0 -8px;color:var(--ink)}
